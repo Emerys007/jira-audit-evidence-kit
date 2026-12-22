@@ -1,0 +1,54 @@
+{
+  "name": "@appsync/jira-audit-evidence-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency SOC 2 and ISO 27001 Jira change-freeze, CAB approval, and SLA breach evidence manifest generator and SHA-256 chain verifier.",
+  "license": "MIT",
+  "homepage": "https://app-sync.com/approval-evidence",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Emerys007/jira-audit-evidence-kit.git"
+  },
+  "keywords": [
+    "jira",
+    "jsm",
+    "soc2",
+    "iso27001",
+    "audit",
+    "change-freeze",
+    "cab",
+    "sla",
+    "sha256",
+    "evidence",
+    "atlassian"
+  ],
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "audit:prod": "npm audit --omit=dev --audit-level=moderate"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.2",
+    "vitest": "^4.1.12"
+  }
+}
