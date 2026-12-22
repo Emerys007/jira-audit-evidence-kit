@@ -1,5 +1,5 @@
 {
-  "name": "@appsync/jira-audit-evidence-kit",
+  "name": "@app-sync/jira-audit-evidence-kit",
   "version": "1.0.0",
   "description": "Zero-dependency SOC 2 and ISO 27001 Jira change-freeze, CAB approval, and SLA breach evidence manifest generator and SHA-256 chain verifier.",
   "license": "MIT",

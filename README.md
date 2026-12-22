@@ -1,4 +1,4 @@
-# @appsync/jira-audit-evidence-kit
+# @app-sync/jira-audit-evidence-kit
 
 Zero-dependency TypeScript kit for generating and verifying SOC 2 and ISO 27001 Jira Service Management evidence manifests across CAB approvals, change-freeze overrides, and SLA breach sign-offs. Works in Node 20+, Cloudflare Workers, and modern browsers via Web Crypto.
 
@@ -18,7 +18,7 @@ import {
   appendEvidenceEntry,
   buildEvidenceManifest,
   verifyEvidenceManifest,
-} from "@appsync/jira-audit-evidence-kit";
+} from "@app-sync/jira-audit-evidence-kit";
 
 const chain = await appendEvidenceEntry([], {
   issueKey: "CHG-104",

@@ -6,7 +6,7 @@ import {
   verifyEvidenceManifest,
 } from "../src/index";
 
-describe("@appsync/jira-audit-evidence-kit", () => {
+describe("@app-sync/jira-audit-evidence-kit", () => {
   it("builds and verifies a sequential SHA-256 chain and manifest", async () => {
     let chain = await appendEvidenceEntry([], {
       issueKey: "CHG-104",
